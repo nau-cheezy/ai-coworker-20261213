@@ -5,7 +5,8 @@ script sanity-checks that text (a single line, no longer than 120
 characters), writes it into the directory named by ``MAKEFUN_OUTPUT_DIR``
 — ``/output`` when the variable is not set — as ``entry.txt`` with mode
 0644, and prints the line. It touches no network and uses no randomness,
-so repeat runs produce byte-identical output.
+so repeat runs produce byte-identical output. The line itself is the
+entry; this script only checks its shape and copies it unchanged.
 """
 
 import os
